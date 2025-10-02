@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Portfolio — About</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap container">
+      <a class="logo" href="index.html">MyPortfolio</a>
+
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero container">
+      <!-- local image first, fallback to online picsum if missing -->
+      <img
+        src="images/profile.jpg"
+        alt="Profile picture"
+        class="profile-img"
+        width="300" height="300"
+        onerror="this.onerror=null;this.src='https://picsum.photos/seed/profile/300/300';"
+      >
+      <div class="hero-content">
+        <h1>Hello — I'm <span>Gandesri Abhilash</span></h1>
+        <p class="lead">Front-end developer focused on building simple, accessible, and responsive web experiences using HTML, CSS and JavaScript.</p>
+
+        <div class="hero-cta">
+          <a class="btn" href="projects.html">View Projects</a>
+          <a class="btn ghost" href="contact.html">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about container">
+      <h2>About Me</h2>
+      <p>Hi — I'm <strong>Abhilash</strong>. I’m in my 3rd year of Computer Science (CSM) at Siddhartha Institute of Technology and Sciences. I’m into Python, SQL, frontend development, and I use GitHub to keep my projects organized.</p>
+
+      <div class="grid-2">
+        <div>
+          <h3>Education</h3>
+          <ul>
+            <li>B.Tech. Computer Science — Siddhartha Institute of Technology and Sciences</li>
+            <li>Intermediate - Pragathi Junior Collage</li>
+          </ul>
+
+          <h3>Skills</h3>
+          <ul>
+            <li>HTML5, CSS3, JavaScript (ES6+)</li>
+            <li>Responsive design (Flexbox & Grid)</li>
+            <li>Git & GitHub</li>
+            <li>Basic API integration</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Experience & Projects</h3>
+          <ul>
+            <li>Personal portfolio (this site)</li>
+            <li>To-Do App with localStorage</li>
+            <li>Product listing with filtering/sorting</li>
+          </ul>
+
+          <h3>Interests</h3>
+          <p>Reading tech blogs, solving coding problems, UX basics, and contributing to small projects.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Gandesri Abhilash — Built with HTML, CSS & JavaScript</p>
+    </div>
+  </footer>
+</body>
+</html>

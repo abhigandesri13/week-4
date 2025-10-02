@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>To-Do List — Internship Project</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="todo-app container">
+    <header>
+      <h1>My To-Do List</h1>
+      <p class="muted">Add tasks, mark complete, delete.</p>
+    </header>
+
+    <section class="input-row">
+      <input id="taskInput" type="text" placeholder="Add a new task and press Enter or click Add" aria-label="New task">
+      <button id="addTaskBtn">Add</button>
+    </section>
+
+    <section class="list-section">
+      <ul id="taskList" class="task-list" aria-live="polite"></ul>
+      <p id="emptyMsg" class="muted center">No tasks yet — add a task above.</p>
+    </section>
+
+    <section class="controls">
+      <button id="clearCompleted" class="btn ghost">Clear Completed</button>
+      <button id="clearAll" class="btn ghost">Clear All</button>
+    </section>
+
+    <footer class="foot muted small">Saved locally in your browser</footer>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
